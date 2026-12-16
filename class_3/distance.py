@@ -43,7 +43,7 @@ try:
     d2 = Distance(1, 9)
 
     d3 = d1 + d2
-    d4 = d2 - d1
+    d4 = d1 - d2
 
     print("Distance 1:", d1)
     print("Distance 2:", d2)
